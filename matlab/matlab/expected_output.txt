@@ -1,0 +1,59 @@
+# Output of the scripts (reference run, GNU Octave 8.4; MATLAB prints the same numbers except where random noise is used)
+
+>> run_all
+
+================ AMR simulation in MATLAB ================
+
+[1] Task 2 at 1.0 m/s
+    finished in 12.8 s | tape contacts 4 | collisions 0 | closest approach 17.5 cm
+    t=2.8 s  x=2.05 m  OBSTACLE in right lane, 1.97 m ahead -> changing to the left lane
+    t=6.2 s  x=4.57 m  lane change finished
+    t=7.9 s  x=6.05 m  OBSTACLE in left lane, 1.92 m ahead -> changing to the right lane
+    t=11.2 s  x=8.57 m  lane change finished
+    tape contacts at x = [2.96 3.53 6.79 7.48] m
+
+[2] Task 1 at 1.2 m/s
+    centred start:        9.1 s, max path error 0.0 cm, contacts 0
+    8 cm off, 11.5 deg:   9.9 s, error after 2 s: max 7.2 cm, contacts 1
+
+[3] Task 1 speed sweep (MATLAB model vs Gazebo)
+    speed [m/s] | MATLAB time [s] | Gazebo time [s] | contacts
+          0.4   |          25.4   |          25.1   | 0
+          0.6   |          17.0   |          16.7   | 0
+          0.8   |          12.9   |          12.7   | 0
+          1.0   |          10.6   |          10.4   | 0
+          1.2   |           9.1   |           8.9   | 0
+
+    Task 2 speed sweep (MATLAB model vs Gazebo)
+    speed | time MATLAB / Gazebo [s] | contacts M / G | collisions | closest M / G [cm]
+     0.6  |      19.7 / 19.2           |    4 / 4        |      0     |   24.9 / 22.1
+     0.8  |      15.6 / 15.1           |    4 / 4        |      0     |   20.4 / 17.9
+     1.0  |      12.8 / 12.3           |    4 / 4        |      0     |   17.5 / 14.9
+     1.2  |      11.0 / 10.8           |    4 / 4        |      0     |   13.0 / 12.9
+
+[4] Robustness at 1.0 m/s (with sensor noise)
+    case                                         | time M / G [s] | contacts M / G | collisions
+    boxes 3 m right, 6.5 m left                  |  12.7 / 12.4    |    4 / 4       | 0
+    boxes 3 m left, 6 m right                    |  11.9 / 11.6    |    2 / 2       | 0
+    start 6 cm off, rot 8.6 deg (boxes 4/8)      |  13.0 / 12.4    |    4 / 4       | 0
+    start -7 cm, rot -11.5 deg (boxes 3/6.5)     |  12.4 / 12.1    |    4 / 4       | 0
+    start 5 cm, rot 5.7 deg (boxes 3 left/6 r)   |  12.4 / 12.1    |    2 / 2       | 0
+
+Figures saved in .../matlab/figures
+
+>> ekf_fusion_demo
+
+EKF sensor fusion: 30 random runs per scenario (medians)
+  scenario                     | heading RMS [deg]   | final position error [m] | EKF better (heading / position) | gyro bias
+                               | odo -> EKF (gyro)   | odo -> EKF               |                                 | estimate
+  no slip (3 % scale error)    |  3.1 ->  3.1 (29.8) |  0.79 ->  0.59          | 15 / 30 of 30                  | 0.0151
+  wheel slip for 6 s           |  8.7 ->  7.7 (29.8) |  1.54 ->  0.79          | 30 / 30 of 30                  | 0.0204
+  (true gyro bias 0.015 rad/s; the gyro alone, without the bias estimate, is off by about 30 degrees)
+
+>> check_simulink_equations
+
+Simulink equations: v_ref 0.8 m/s, start 8 cm off and rotated 5.7 deg, lane change of 0.4 m at t = 4 s
+  lateral error before the lane change (t = 3..4 s): max 0.7 cm
+  after the lane change (t > 10 s):                  max 0.1 cm
+  final speed 0.80 m/s, distance travelled 16.0 m
+
