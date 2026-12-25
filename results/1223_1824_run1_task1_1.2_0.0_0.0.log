@@ -1,0 +1,52 @@
+[INFO] [launch]: All log files can be found below /home/ahmeed/.ros/log/2026-12-23-18-27-58-746694-ahmeed-VMware-Virtual-Platform-22971
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [22979]
+[INFO] [create-2]: process started with pid [22980]
+[INFO] [parameter_bridge-3]: process started with pid [22981]
+[INFO] [lane_detector-4]: process started with pid [22982]
+[INFO] [localization-5]: process started with pid [22984]
+[INFO] [obstacle_detector-6]: process started with pid [22985]
+[INFO] [evaluator-7]: process started with pid [22986]
+[INFO] [mission_control-8]: process started with pid [22987]
+[create-2] [INFO] [1798043279.995183951] [ros_gz_sim]: Requesting list of world names.
+[parameter_bridge-3] [INFO] [1798043280.955031777] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798043280.983394558] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798043281.033923000] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798043281.081578306] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798043281.112140784] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/joint_states (gz.msgs.Model) -> /joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798043281.157651172] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/imu (gz.msgs.IMU) -> /imu (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798043281.173746214] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798043281.193926715] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/image_raw (gz.msgs.Image) -> /camera/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798043281.212114816] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/camera_info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798043281.226963901] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/world/ahmed_world/dynamic_pose/info (gz.msgs.Pose_V) -> /ground_truth (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[obstacle_detector-6] [INFO] [1798043284.713444897] [obstacle_detector]: obstacle_detector ready
+[create-2] [INFO] [1798043284.996659618] [ros_gz_sim]: Requesting list of world names.
+[localization-5] [INFO] [1798043285.184403537] [localization]: localization ready (EKF: wheel odometry + IMU gyro)
+[mission_control-8] [INFO] [1798043285.329024123] [mission_control]: mission_control ready: task1, v_ref=1.20 m/s
+[evaluator-7] [INFO] [1798043285.594907347] [evaluator]: evaluator ready (ground truth, does not control the robot)
+[lane_detector-4] [INFO] [1798043288.025101948] [lane_detector]: lane_detector ready, waiting for /camera/image_raw
+[create-2] [INFO] [1798043290.002747132] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798043295.004685864] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798043300.011308603] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798043305.335322462] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798043310.351817198] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798043315.385904663] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798043320.648991131] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798043325.730614783] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798043330.733381988] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798043335.739558008] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798043340.741995219] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798043345.744418133] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798043350.745762518] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798043355.846082106] [ros_gz_sim]: Requesting list of world names.
+[gazebo-1] Killed
+[create-2] [INFO] [1798043360.848409676] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798043365.849336140] [ros_gz_sim]: Requesting list of world names.
+[ERROR] [gazebo-1]: process has died [pid 22979, exit code -9, cmd 'ruby /opt/ros/lyrical/opt/gz_tools_vendor/bin/gz sim -r /home/ahmeed/ahmed_ws/install/ahmed_sim/share/ahmed_sim/worlds/task1.sdf --render-engine ogre --force-version 10'].
+[ERROR] [parameter_bridge-3]: process has died [pid 22981, exit code -9, cmd '/opt/ros/lyrical/lib/ros_gz_bridge/parameter_bridge --ros-args --params-file /tmp/launch_params_kxf06qeg'].
+[ERROR] [create-2]: process has died [pid 22980, exit code -9, cmd '/opt/ros/lyrical/lib/ros_gz_sim/create -file /home/ahmeed/ahmed_ws/install/ahmed_sim/share/ahmed_sim/models/ahmed.sdf -name ahmed -x 0.0 -y 0.0 -z 0.005 -Y 0.0 --ros-args'].
+[ERROR] [obstacle_detector-6]: process has died [pid 22985, exit code -9, cmd '/home/ahmeed/ahmed_ws/install/ahmed_sim/lib/ahmed_sim/obstacle_detector --ros-args --params-file /tmp/launch_params_ls4fl6z8'].
+[ERROR] [localization-5]: process has died [pid 22984, exit code -9, cmd '/home/ahmeed/ahmed_ws/install/ahmed_sim/lib/ahmed_sim/localization --ros-args --params-file /tmp/launch_params_uk6jmj1v'].
+[ERROR] [mission_control-8]: process has died [pid 22987, exit code -9, cmd '/home/ahmeed/ahmed_ws/install/ahmed_sim/lib/ahmed_sim/mission_control --ros-args --params-file /tmp/launch_params_vf5e46sq'].
+[ERROR] [evaluator-7]: process has died [pid 22986, exit code -9, cmd '/home/ahmeed/ahmed_ws/install/ahmed_sim/lib/ahmed_sim/evaluator --ros-args --params-file /tmp/launch_params_eawbg8j_'].
+[ERROR] [lane_detector-4]: process has died [pid 22982, exit code -9, cmd '/home/ahmeed/ahmed_ws/install/ahmed_sim/lib/ahmed_sim/lane_detector --ros-args --params-file /tmp/launch_params_77n35mzt'].

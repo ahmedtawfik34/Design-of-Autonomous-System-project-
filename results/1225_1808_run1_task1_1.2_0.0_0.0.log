@@ -1,0 +1,214 @@
+[INFO] [launch]: All log files can be found below /home/ahmeed/.ros/log/2026-12-25-18-08-27-787379-ahmeed-VMware-Virtual-Platform-6251
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [6314]
+[INFO] [create-2]: process started with pid [6315]
+[INFO] [parameter_bridge-3]: process started with pid [6316]
+[INFO] [lane_detector-4]: process started with pid [6319]
+[INFO] [localization-5]: process started with pid [6320]
+[INFO] [obstacle_detector-6]: process started with pid [6321]
+[INFO] [evaluator-7]: process started with pid [6322]
+[INFO] [mission_control-8]: process started with pid [6323]
+[create-2] [INFO] [1798214909.357346290] [ros_gz_sim]: Requesting list of world names.
+[parameter_bridge-3] [INFO] [1798214910.553003393] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798214910.557317420] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798214910.567731441] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798214910.662688170] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798214910.674836967] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/joint_states (gz.msgs.Model) -> /joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798214910.685140222] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/imu (gz.msgs.IMU) -> /imu (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798214910.687484198] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798214910.693809694] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/image_raw (gz.msgs.Image) -> /camera/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798214910.697814671] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/camera_info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798214910.701664444] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/world/ahmed_world/dynamic_pose/info (gz.msgs.Pose_V) -> /ground_truth (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[obstacle_detector-6] [INFO] [1798214910.861682840] [obstacle_detector]: obstacle_detector ready
+[evaluator-7] [INFO] [1798214910.975848228] [evaluator]: evaluator ready (ground truth, does not control the robot)
+[mission_control-8] [INFO] [1798214910.993236789] [mission_control]: mission_control ready: task1, v_ref=1.20 m/s
+[localization-5] [INFO] [1798214911.014818870] [localization]: localization ready (EKF: wheel odometry + IMU gyro)
+[lane_detector-4] [INFO] [1798214911.213665855] [lane_detector]: lane_detector ready, waiting for /camera/image_raw
+[create-2] [INFO] [1798214912.336767009] [ros_gz_sim]: Entity creation successful.
+[INFO] [create-2]: process has finished cleanly [pid 6315]
+[parameter_bridge-3] [INFO] [1798214913.169830392] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[lane_detector-4] [INFO] [1798214913.176130158] [lane_detector]: psi=-0.000 rad  lines at [0.196, -0.196] m
+[lane_detector-4] [INFO] [1798214914.345416331] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214915.348576050] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798214915.853686971] [mission_control]: GO
+[mission_control-8] [INFO] [1798214915.914466421] [mission_control]: FINISHED 10.8 m in 0.0 s (simulation time). Path-tracking error: mean 0.0 cm, max 0.0 cm
+[lane_detector-4] [INFO] [1798214916.424827021] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214917.479337648] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214918.534142846] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214919.548365646] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214920.627176789] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214921.634588745] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214922.653622734] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214923.677595626] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214924.708195539] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214925.780033324] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214926.861517568] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214928.006856192] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214929.038894488] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214930.125417628] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214931.285396193] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214932.311219875] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214933.341608597] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214934.438503544] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214935.441593760] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214936.494228000] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214937.541610003] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214938.689186933] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214939.709108422] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214940.758055688] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214941.774261095] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214942.810374293] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214943.852955829] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214944.922452161] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214946.023698125] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214947.183507074] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214948.329356091] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214949.418095062] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214950.648672751] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214951.719853600] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214952.765510354] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214953.783547061] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214954.799857621] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214956.003408474] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214957.007382158] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214958.152324884] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214959.309748407] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214960.353986386] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214961.568451314] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214962.665190737] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214963.826569025] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214964.908074648] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214966.039890802] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214967.074218602] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214968.084464627] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214969.103157260] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214970.142725569] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214971.175357499] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214972.233613212] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214973.340402214] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214974.442767611] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214975.463494447] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214976.467946242] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214977.518206806] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214978.621110004] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214979.690600247] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214980.796116937] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214981.804265061] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214982.863092221] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214983.910155783] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214984.960166996] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214986.066059713] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214987.106517725] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214988.163495742] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214989.177196980] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214990.281813552] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214991.354423414] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214992.417833635] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214993.451633605] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214994.493053418] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214995.595744867] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214996.682543216] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214997.725673352] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214998.833406900] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798214999.857725378] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215000.864523776] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215001.914294023] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215003.020612772] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215004.187768604] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215005.286527935] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215006.418864235] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215007.492439141] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215008.582641899] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215009.758593184] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215011.002056476] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215012.065129706] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215013.196612521] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215014.268416804] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215015.365440245] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215016.460289119] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215017.611611707] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215018.686872100] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215019.949961695] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215021.036673539] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215022.177082806] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215023.259123580] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215024.300137280] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215025.508393973] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215026.671249130] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215027.701719908] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215028.713047450] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215029.914317210] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215030.961574615] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215032.026489050] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215033.092044296] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215034.115246352] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215035.115746400] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215036.181822418] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215037.206195096] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215038.313243048] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215039.395207238] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215040.483477437] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215041.588044727] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215042.720499257] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215043.722148321] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215044.764401314] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215045.989862751] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215047.081572182] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215048.497300332] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215049.683748912] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215050.830205783] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215051.943679103] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215053.108336647] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215054.256539362] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215055.319224836] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215056.391516223] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215057.396763618] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215058.454677671] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215059.537769720] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215060.655487753] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215061.759744852] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215062.792477574] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215063.880725431] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215064.974723909] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215066.087821915] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215067.184366061] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215068.232298171] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215069.343771497] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215070.462737244] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215071.488629672] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215072.541143019] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215073.717706725] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215074.838103395] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215075.931011644] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798215077.100681383] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[parameter_bridge-3] [INFO] [1798215077.236990267] [rclcpp]: signal_handler(signum=2)
+[localization-5] Traceback (most recent call last):
+[localization-5]   File "/home/ahmeed/ahmed_ws/install/ahmed_sim/lib/ahmed_sim/localization", line 33, in <module>
+[localization-5]     sys.exit(load_entry_point('ahmed-sim==0.1.0', 'console_scripts', 'localization')())
+[localization-5]              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[localization-5]   File "/home/ahmeed/ahmed_ws/install/ahmed_sim/lib/python3.14/site-packages/ahmed_sim/localization.py", line 70, in main
+[localization-5]     rclpy.spin(node)
+[localization-5]     ~~~~~~~~~~^^^^^^
+[localization-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/__init__.py", line 324, in spin
+[localization-5]     executor.spin_once()
+[localization-5]     ~~~~~~~~~~~~~~~~~~^^
+[localization-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 1033, in spin_once
+[localization-5]     self._spin_once_impl(timeout_sec)
+[localization-5]     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+[localization-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 1025, in _spin_once_impl
+[localization-5]     raise exception
+[localization-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/task.py", line 351, in _execute_coroutine_step
+[localization-5]     result = coro.send(None)
+[localization-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 675, in handler
+[localization-5]     call_coroutine = take_from_wait_list(entity)
+[localization-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 553, in _take_subscription
+[localization-5]     msg_info = sub.handle.take_message(sub.msg_type, sub.raw)
+[localization-5] RuntimeError: Unable to convert call argument '0' to Python object (#define PYBIND11_DETAILED_ERROR_MESSAGES or compile in debug mode for details)
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 6316]
+[INFO] [evaluator-7]: process has finished cleanly [pid 6322]
+[INFO] [mission_control-8]: process has finished cleanly [pid 6323]
+[INFO] [obstacle_detector-6]: process has finished cleanly [pid 6321]
+[INFO] [lane_detector-4]: process has finished cleanly [pid 6319]
+[ERROR] [localization-5]: process has died [pid 6320, exit code 1, cmd '/home/ahmeed/ahmed_ws/install/ahmed_sim/lib/ahmed_sim/localization --ros-args --params-file /tmp/launch_params_67j09y8j'].
+[ERROR] [gazebo-1]: process has died [pid 6314, exit code -2, cmd 'ruby /opt/ros/lyrical/opt/gz_tools_vendor/bin/gz sim -r /home/ahmeed/ahmed_ws/install/ahmed_sim/share/ahmed_sim/worlds/task1.sdf --render-engine ogre --force-version 10'].

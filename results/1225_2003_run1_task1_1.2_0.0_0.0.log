@@ -1,0 +1,123 @@
+[INFO] [launch]: All log files can be found below /home/ahmeed/.ros/log/2026-12-25-20-03-35-543201-ahmeed-VMware-Virtual-Platform-17009
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [17017]
+[INFO] [create-2]: process started with pid [17018]
+[INFO] [parameter_bridge-3]: process started with pid [17019]
+[INFO] [lane_detector-4]: process started with pid [17020]
+[INFO] [localization-5]: process started with pid [17022]
+[INFO] [obstacle_detector-6]: process started with pid [17023]
+[INFO] [evaluator-7]: process started with pid [17024]
+[INFO] [mission_control-8]: process started with pid [17025]
+[create-2] [INFO] [1798221816.485041672] [ros_gz_sim]: Requesting list of world names.
+[parameter_bridge-3] [INFO] [1798221817.595680461] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798221817.665984319] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798221817.680483026] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798221817.695700071] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798221817.712618264] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/joint_states (gz.msgs.Model) -> /joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798221817.724286487] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/imu (gz.msgs.IMU) -> /imu (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798221817.727617058] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798221817.732757407] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/image_raw (gz.msgs.Image) -> /camera/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798221817.737490796] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/camera_info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798221817.745572451] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/world/ahmed_world/dynamic_pose/info (gz.msgs.Pose_V) -> /ground_truth (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[obstacle_detector-6] [INFO] [1798221818.630493995] [obstacle_detector]: obstacle_detector ready
+[evaluator-7] [INFO] [1798221818.761926249] [evaluator]: evaluator ready (ground truth, does not control the robot)
+[mission_control-8] [INFO] [1798221818.946020288] [mission_control]: mission_control ready: task1, v_ref=1.20 m/s
+[localization-5] [INFO] [1798221819.032933379] [localization]: localization ready (EKF: wheel odometry + IMU gyro)
+[create-2] [INFO] [1798221819.967709143] [ros_gz_sim]: Entity creation successful.
+[lane_detector-4] [INFO] [1798221820.167795358] [lane_detector]: lane_detector ready, waiting for /camera/image_raw
+[INFO] [create-2]: process has finished cleanly [pid 17018]
+[parameter_bridge-3] [INFO] [1798221821.360869064] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[lane_detector-4] [INFO] [1798221821.388497609] [lane_detector]: psi=-0.000 rad  lines at [0.196, -0.196] m
+[lane_detector-4] [INFO] [1798221822.419106495] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798221823.485112753] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798221823.622508247] [mission_control]: GO
+[mission_control-8] [INFO] [1798221823.686896178] [mission_control]: x=-0.00 m  FOLLOW lane=right mode=CAMERA  y=+0.00 m  v=1.44  w=+0.00
+[lane_detector-4] [INFO] [1798221824.595660966] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798221824.722590669] [mission_control]: x=0.31 m  FOLLOW lane=right mode=CAMERA  y=+0.00 m  v=1.44  w=+0.00
+[lane_detector-4] [INFO] [1798221825.688439647] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.2] m
+[mission_control-8] [INFO] [1798221825.840742661] [mission_control]: x=1.29 m  FOLLOW lane=right mode=CAMERA  y=-0.00 m  v=1.28  w=-0.00
+[lane_detector-4] [INFO] [1798221826.712907610] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798221826.890841380] [mission_control]: x=2.05 m  FOLLOW lane=right mode=CAMERA  y=-0.00 m  v=1.26  w=+0.00
+[lane_detector-4] [INFO] [1798221827.752524662] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798221827.944777663] [mission_control]: x=3.00 m  FOLLOW lane=right mode=CAMERA  y=+0.00 m  v=1.25  w=+0.00
+[lane_detector-4] [INFO] [1798221828.899416609] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798221828.968070351] [mission_control]: x=3.88 m  FOLLOW lane=right mode=CAMERA  y=+0.00 m  v=1.24  w=+0.00
+[lane_detector-4] [INFO] [1798221829.980741089] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798221829.996421504] [mission_control]: x=4.67 m  FOLLOW lane=right mode=CAMERA  y=-0.00 m  v=1.23  w=-0.00
+[lane_detector-4] [INFO] [1798221831.038103874] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798221831.052790467] [mission_control]: x=5.53 m  FOLLOW lane=right mode=CAMERA  y=+0.00 m  v=1.23  w=+0.00
+[lane_detector-4] [INFO] [1798221832.072445596] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798221832.082868373] [mission_control]: x=6.39 m  FOLLOW lane=right mode=CAMERA  y=+0.00 m  v=1.22  w=+0.00
+[lane_detector-4] [INFO] [1798221833.110995302] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798221833.125425623] [mission_control]: x=7.24 m  FOLLOW lane=right mode=CAMERA  y=+0.00 m  v=1.22  w=-0.00
+[mission_control-8] [INFO] [1798221834.134222640] [mission_control]: x=8.02 m  FOLLOW lane=right mode=CAMERA  y=+0.00 m  v=1.22  w=-0.00
+[lane_detector-4] [INFO] [1798221834.152997045] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798221835.189130899] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798221835.214244724] [mission_control]: x=8.95 m  FOLLOW lane=right mode=CAMERA  y=-0.00 m  v=1.21  w=+0.00
+[mission_control-8] [INFO] [1798221836.215948095] [mission_control]: x=9.72 m  FOLLOW lane=right mode=CAMERA  y=-0.00 m  v=1.21  w=+0.00
+[lane_detector-4] [INFO] [1798221836.240012778] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.2] m
+[evaluator-7] [INFO] [1798221836.476998834] [evaluator]: RESULT  tape contacts: 0 [] | collisions: 0 | closest approach to an obstacle: n/a | pose samples: 616, largest gap 3.1 cm
+[mission_control-8] [INFO] [1798221836.533511760] [mission_control]: FINISHED 10.0 m in 8.9 s (simulation time). Path-tracking error: mean 0.0 cm, max 0.0 cm
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[parameter_bridge-3] [INFO] [1798221984.458012577] [rclcpp]: signal_handler(signum=2)
+[evaluator-7] Exception ignored while calling deallocator <function Future.__del__ at 0x7f917edf9170>:
+[evaluator-7] Traceback (most recent call last):
+[evaluator-7]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/task.py", line 62, in __del__
+[evaluator-7]     def __del__(self) -> None:
+[evaluator-7] KeyboardInterrupt: 
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 17019]
+[obstacle_detector-6] Traceback (most recent call last):
+[obstacle_detector-6]   File "/home/ahmeed/ahmed_ws/install/ahmed_sim/lib/ahmed_sim/obstacle_detector", line 33, in <module>
+[obstacle_detector-6]     sys.exit(load_entry_point('ahmed-sim==0.1.0', 'console_scripts', 'obstacle_detector')())
+[obstacle_detector-6]              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[obstacle_detector-6]   File "/home/ahmeed/ahmed_ws/install/ahmed_sim/lib/python3.14/site-packages/ahmed_sim/obstacle_detector.py", line 42, in main
+[obstacle_detector-6]     rclpy.spin(node)
+[obstacle_detector-6]     ~~~~~~~~~~^^^^^^
+[obstacle_detector-6]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/__init__.py", line 324, in spin
+[obstacle_detector-6]     executor.spin_once()
+[obstacle_detector-6]     ~~~~~~~~~~~~~~~~~~^^
+[obstacle_detector-6]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 1033, in spin_once
+[obstacle_detector-6]     self._spin_once_impl(timeout_sec)
+[obstacle_detector-6]     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+[obstacle_detector-6]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 1025, in _spin_once_impl
+[obstacle_detector-6]     raise exception
+[obstacle_detector-6]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/task.py", line 351, in _execute_coroutine_step
+[obstacle_detector-6]     result = coro.send(None)
+[obstacle_detector-6]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 675, in handler
+[obstacle_detector-6]     call_coroutine = take_from_wait_list(entity)
+[obstacle_detector-6]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 553, in _take_subscription
+[obstacle_detector-6]     msg_info = sub.handle.take_message(sub.msg_type, sub.raw)
+[obstacle_detector-6] RuntimeError: Unable to convert call argument '0' to Python object (#define PYBIND11_DETAILED_ERROR_MESSAGES or compile in debug mode for details)
+[evaluator-7] Traceback (most recent call last):
+[evaluator-7]   File "/home/ahmeed/ahmed_ws/install/ahmed_sim/lib/ahmed_sim/evaluator", line 33, in <module>
+[evaluator-7]     sys.exit(load_entry_point('ahmed-sim==0.1.0', 'console_scripts', 'evaluator')())
+[evaluator-7]              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[evaluator-7]   File "/home/ahmeed/ahmed_ws/install/ahmed_sim/lib/python3.14/site-packages/ahmed_sim/evaluator.py", line 65, in main
+[evaluator-7]     rclpy.spin(node)
+[evaluator-7]     ~~~~~~~~~~^^^^^^
+[evaluator-7]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/__init__.py", line 324, in spin
+[evaluator-7]     executor.spin_once()
+[evaluator-7]     ~~~~~~~~~~~~~~~~~~^^
+[evaluator-7]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 1033, in spin_once
+[evaluator-7]     self._spin_once_impl(timeout_sec)
+[evaluator-7]     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+[evaluator-7]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 1013, in _spin_once_impl
+[evaluator-7]     handler, entity, node = self.wait_for_ready_callbacks(
+[evaluator-7]                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[evaluator-7]         timeout_sec, None, wait_condition)
+[evaluator-7]         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[evaluator-7]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 983, in wait_for_ready_callbacks
+[evaluator-7]     return next(self._cb_iter)
+[evaluator-7]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 861, in _wait_for_ready_callbacks
+[evaluator-7]     wait_set = _rclpy.WaitSet(
+[evaluator-7]         entity_count.num_subscriptions,
+[evaluator-7]     ...<4 lines>...
+[evaluator-7]         entity_count.num_events,
+[evaluator-7]         self._context.handle)
+[evaluator-7] rclpy._rclpy_pybind11.RCLError: failed to initialize wait set: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/wait.c:110
+[INFO] [mission_control-8]: process has finished cleanly [pid 17025]
+[INFO] [lane_detector-4]: process has finished cleanly [pid 17020]
+[INFO] [localization-5]: process has finished cleanly [pid 17022]
+[ERROR] [gazebo-1]: process has died [pid 17017, exit code -2, cmd 'ruby /opt/ros/lyrical/opt/gz_tools_vendor/bin/gz sim -r /home/ahmeed/ahmed_ws/install/ahmed_sim/share/ahmed_sim/worlds/task1.sdf --render-engine ogre --force-version 10'].
+[ERROR] [obstacle_detector-6]: process has died [pid 17023, exit code 1, cmd '/home/ahmeed/ahmed_ws/install/ahmed_sim/lib/ahmed_sim/obstacle_detector --ros-args --params-file /tmp/launch_params_aei4dves'].
+[ERROR] [evaluator-7]: process has died [pid 17024, exit code 1, cmd '/home/ahmeed/ahmed_ws/install/ahmed_sim/lib/ahmed_sim/evaluator --ros-args --params-file /tmp/launch_params_m1k9nngw'].

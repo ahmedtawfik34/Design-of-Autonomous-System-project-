@@ -1,0 +1,73 @@
+[INFO] [launch]: All log files can be found below /home/ahmeed/.ros/log/2026-12-23-18-11-20-364787-ahmeed-VMware-Virtual-Platform-21524
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [21532]
+[INFO] [create-2]: process started with pid [21533]
+[INFO] [parameter_bridge-3]: process started with pid [21534]
+[INFO] [lane_detector-4]: process started with pid [21536]
+[INFO] [localization-5]: process started with pid [21537]
+[INFO] [obstacle_detector-6]: process started with pid [21538]
+[INFO] [evaluator-7]: process started with pid [21539]
+[INFO] [mission_control-8]: process started with pid [21540]
+[create-2] [INFO] [1798042282.417069811] [ros_gz_sim]: Requesting list of world names.
+[parameter_bridge-3] [INFO] [1798042283.438803850] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798042283.465351960] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798042283.591447108] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798042283.682473837] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798042283.742368182] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/joint_states (gz.msgs.Model) -> /joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798042283.808162617] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/imu (gz.msgs.IMU) -> /imu (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798042283.834587710] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798042283.865905791] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/image_raw (gz.msgs.Image) -> /camera/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798042283.922189935] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/camera_info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798042283.958851768] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/world/ahmed_world/dynamic_pose/info (gz.msgs.Pose_V) -> /ground_truth (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[create-2] [INFO] [1798042287.420554022] [ros_gz_sim]: Requesting list of world names.
+[obstacle_detector-6] [INFO] [1798042290.673440952] [obstacle_detector]: obstacle_detector ready
+[localization-5] [INFO] [1798042291.263885628] [localization]: localization ready (EKF: wheel odometry + IMU gyro)
+[mission_control-8] [INFO] [1798042291.718825328] [mission_control]: mission_control ready: task1, v_ref=1.20 m/s
+[evaluator-7] [INFO] [1798042291.755846879] [evaluator]: evaluator ready (ground truth, does not control the robot)
+[create-2] [INFO] [1798042292.447145119] [ros_gz_sim]: Requesting list of world names.
+[lane_detector-4] [INFO] [1798042295.417059460] [lane_detector]: lane_detector ready, waiting for /camera/image_raw
+[create-2] [INFO] [1798042297.511851818] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042302.513145106] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042307.514059035] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042312.514777914] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042317.516103732] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042322.518333237] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042327.519838124] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042332.521217224] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042337.522639216] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042342.523667231] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042347.524806955] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042352.525979468] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042357.526890106] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042362.528162317] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042367.529686083] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042372.530946677] [ros_gz_sim]: Requesting list of world names.
+[gazebo-1] Killed
+[create-2] [INFO] [1798042377.532662583] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042382.533990023] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042387.535469999] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042392.536700960] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042397.537704017] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042402.538644156] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042407.539562898] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042412.540810422] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042417.542186021] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042422.543343359] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042427.544239515] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042432.545268256] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042437.546419065] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042442.547517765] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798042447.550473218] [ros_gz_sim]: Requesting list of world names.
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+[parameter_bridge-3] [INFO] [1798042448.921864832] [rclcpp]: signal_handler(signum=2)
+[create-2] [INFO] [1798042448.924695401] [rclcpp]: signal_handler(signum=2)
+[ERROR] [gazebo-1]: process has died [pid 21532, exit code -2, cmd 'ruby /opt/ros/lyrical/opt/gz_tools_vendor/bin/gz sim -r /home/ahmeed/ahmed_ws/install/ahmed_sim/share/ahmed_sim/worlds/task1.sdf --render-engine ogre --force-version 10'].
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 21534]
+[INFO] [localization-5]: process has finished cleanly [pid 21537]
+[INFO] [obstacle_detector-6]: process has finished cleanly [pid 21538]
+[INFO] [mission_control-8]: process has finished cleanly [pid 21540]
+[INFO] [evaluator-7]: process has finished cleanly [pid 21539]
+[INFO] [lane_detector-4]: process has finished cleanly [pid 21536]
+[create-2] [INFO] [1798042452.551739864] [ros_gz_sim]: Timed out when getting world names.
+[ERROR] [create-2]: process has died [pid 21533, exit code 255, cmd '/opt/ros/lyrical/lib/ros_gz_sim/create -file /home/ahmeed/ahmed_ws/install/ahmed_sim/share/ahmed_sim/models/ahmed.sdf -name ahmed -x 0.0 -y 0.0 -z 0.005 -Y 0.0 --ros-args'].

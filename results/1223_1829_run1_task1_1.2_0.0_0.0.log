@@ -1,0 +1,76 @@
+[INFO] [launch]: All log files can be found below /home/ahmeed/.ros/log/2026-12-23-18-29-38-132219-ahmeed-VMware-Virtual-Platform-23241
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [23249]
+[INFO] [create-2]: process started with pid [23250]
+[INFO] [parameter_bridge-3]: process started with pid [23251]
+[INFO] [lane_detector-4]: process started with pid [23252]
+[INFO] [localization-5]: process started with pid [23253]
+[INFO] [obstacle_detector-6]: process started with pid [23254]
+[INFO] [evaluator-7]: process started with pid [23256]
+[INFO] [mission_control-8]: process started with pid [23257]
+[create-2] [INFO] [1798043382.207743333] [ros_gz_sim]: Requesting list of world names.
+[parameter_bridge-3] [INFO] [1798043383.210737474] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798043383.231796445] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798043383.314839368] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798043383.397312391] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798043383.488447884] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/joint_states (gz.msgs.Model) -> /joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798043383.552359669] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/imu (gz.msgs.IMU) -> /imu (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798043383.576937924] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798043383.592715003] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/image_raw (gz.msgs.Image) -> /camera/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798043383.602616075] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/camera_info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798043383.617122988] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/world/ahmed_world/dynamic_pose/info (gz.msgs.Pose_V) -> /ground_truth (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[obstacle_detector-6] [INFO] [1798043389.261185053] [obstacle_detector]: obstacle_detector ready
+[mission_control-8] [INFO] [1798043389.440147491] [mission_control]: mission_control ready: task1, v_ref=1.20 m/s
+[evaluator-7] [INFO] [1798043389.591449312] [evaluator]: evaluator ready (ground truth, does not control the robot)
+[localization-5] [INFO] [1798043389.693552529] [localization]: localization ready (EKF: wheel odometry + IMU gyro)
+[create-2] [INFO] [1798043389.843813597] [ros_gz_sim]: Entity creation successful.
+[INFO] [create-2]: process has finished cleanly [pid 23250]
+[gazebo-1] NodeShare::RecvSrvResponse(): Error removing request handler
+[gazebo-1] NodeShare::RecvSrvResponse(): Error removing request handler
+[lane_detector-4] [INFO] [1798043392.145417453] [lane_detector]: lane_detector ready, waiting for /camera/image_raw
+[parameter_bridge-3] [INFO] [1798043392.585811855] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[lane_detector-4] [INFO] [1798043392.780857968] [lane_detector]: psi=-0.000 rad  lines at [0.196, -0.196] m
+[lane_detector-4] [INFO] [1798043393.845952473] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798043394.983858330] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798043396.147764192] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798043396.274586462] [mission_control]: GO
+[mission_control-8] [INFO] [1798043396.340404523] [mission_control]: x=-0.00 m  FOLLOW lane=right mode=CAMERA  y=+0.00 m  v=1.44  w=+0.00
+[lane_detector-4] [INFO] [1798043397.358699277] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798043397.382935108] [mission_control]: x=0.15 m  FOLLOW lane=right mode=CAMERA  y=+0.00 m  v=1.44  w=-0.00
+[mission_control-8] [INFO] [1798043398.403584723] [mission_control]: x=0.59 m  FOLLOW lane=right mode=CAMERA  y=+0.00 m  v=1.44  w=-0.00
+[lane_detector-4] [INFO] [1798043398.530525519] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798043399.523311520] [mission_control]: x=1.24 m  FOLLOW lane=right mode=CAMERA  y=+0.00 m  v=1.26  w=-0.00
+[lane_detector-4] [INFO] [1798043399.735573167] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798043400.540266230] [mission_control]: x=1.79 m  FOLLOW lane=right mode=CAMERA  y=+0.00 m  v=1.26  w=+0.00
+[lane_detector-4] [INFO] [1798043400.806248969] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798043401.543122545] [mission_control]: x=2.55 m  FOLLOW lane=right mode=CAMERA  y=+0.00 m  v=1.25  w=+0.00
+[lane_detector-4] [INFO] [1798043402.032532265] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.2] m
+[mission_control-8] [INFO] [1798043402.595583419] [mission_control]: x=3.13 m  FOLLOW lane=right mode=CAMERA  y=-0.00 m  v=1.25  w=+0.00
+[lane_detector-4] [INFO] [1798043403.139765094] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798043403.818829221] [mission_control]: x=3.80 m  FOLLOW lane=right mode=CAMERA  y=+0.00 m  v=1.24  w=-0.00
+[lane_detector-4] [INFO] [1798043404.186520935] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.2] m
+[mission_control-8] [INFO] [1798043404.894417209] [mission_control]: x=4.54 m  FOLLOW lane=right mode=CAMERA  y=+0.00 m  v=1.23  w=-0.00
+[lane_detector-4] [INFO] [1798043405.257979145] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798043405.961465302] [mission_control]: x=5.36 m  FOLLOW lane=right mode=CAMERA  y=+0.00 m  v=1.23  w=-0.00
+[lane_detector-4] [INFO] [1798043406.297973836] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798043407.037009786] [mission_control]: x=6.09 m  FOLLOW lane=right mode=CAMERA  y=+0.00 m  v=1.22  w=+0.00
+[lane_detector-4] [INFO] [1798043407.439518951] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.2] m
+[mission_control-8] [INFO] [1798043408.054496517] [mission_control]: x=6.70 m  FOLLOW lane=right mode=CAMERA  y=-0.00 m  v=1.22  w=+0.00
+[lane_detector-4] [INFO] [1798043408.570937597] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.2] m
+[mission_control-8] [INFO] [1798043409.232803476] [mission_control]: x=7.31 m  FOLLOW lane=right mode=CAMERA  y=-0.00 m  v=1.22  w=+0.00
+[lane_detector-4] [INFO] [1798043409.864318088] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.2] m
+[mission_control-8] [INFO] [1798043410.377100409] [mission_control]: x=7.80 m  FOLLOW lane=right mode=CAMERA  y=-0.00 m  v=1.22  w=-0.00
+[lane_detector-4] [INFO] [1798043410.966878336] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798043411.508892957] [mission_control]: x=8.29 m  FOLLOW lane=right mode=CAMERA  y=-0.00 m  v=1.22  w=-0.00
+[lane_detector-4] [INFO] [1798043412.081291358] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798043412.547105575] [mission_control]: x=8.75 m  FOLLOW lane=right mode=CAMERA  y=+0.00 m  v=1.21  w=-0.00
+[lane_detector-4] [INFO] [1798043413.182467073] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.2] m
+[mission_control-8] [INFO] [1798043413.634578772] [mission_control]: x=9.35 m  FOLLOW lane=right mode=CAMERA  y=-0.00 m  v=1.21  w=-0.00
+[lane_detector-4] [INFO] [1798043414.286592633] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798043414.729757689] [mission_control]: x=9.86 m  FOLLOW lane=right mode=CAMERA  y=-0.00 m  v=1.21  w=+0.00
+[evaluator-7] [INFO] [1798043414.975980863] [evaluator]: RESULT  tape contacts: 0 [] | collisions: 0 | closest approach to an obstacle: n/a | pose samples: 825, largest gap 2.5 cm
+[mission_control-8] [INFO] [1798043415.084731746] [mission_control]: FINISHED 10.0 m in 8.8 s (simulation time). Path-tracking error: mean 0.0 cm, max 0.0 cm
+[lane_detector-4] [INFO] [1798043415.309584085] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[gazebo-1] XIO:  fatal IO error 22 (Invalid argument) on X server ":0"
+[gazebo-1]       after 23 requests (23 known processed) with 0 events remaining.
+[ERROR] [gazebo-1]: process has died [pid 23249, exit code 1, cmd 'ruby /opt/ros/lyrical/opt/gz_tools_vendor/bin/gz sim -r /home/ahmeed/ahmed_ws/install/ahmed_sim/share/ahmed_sim/worlds/task1.sdf --render-engine ogre --force-version 10'].

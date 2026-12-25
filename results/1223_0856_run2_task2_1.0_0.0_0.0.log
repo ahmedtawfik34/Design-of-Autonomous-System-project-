@@ -1,0 +1,128 @@
+[INFO] [launch]: All log files can be found below /home/ahmeed/.ros/log/2026-12-23-08-59-53-156450-ahmeed-VMware-Virtual-Platform-5507
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [5516]
+[INFO] [create-2]: process started with pid [5517]
+[INFO] [parameter_bridge-3]: process started with pid [5519]
+[INFO] [lane_detector-4]: process started with pid [5520]
+[INFO] [localization-5]: process started with pid [5521]
+[INFO] [obstacle_detector-6]: process started with pid [5522]
+[INFO] [evaluator-7]: process started with pid [5523]
+[INFO] [mission_control-8]: process started with pid [5524]
+[create-2] [INFO] [1798009199.145920778] [ros_gz_sim]: Requesting list of world names.
+[parameter_bridge-3] [INFO] [1798009200.710939496] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798009200.724324826] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798009200.785749159] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798009200.926537399] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798009201.058951998] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/joint_states (gz.msgs.Model) -> /joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798009201.120184781] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/imu (gz.msgs.IMU) -> /imu (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798009201.138986852] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798009201.173916255] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/image_raw (gz.msgs.Image) -> /camera/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798009201.209758644] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/camera_info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798009201.226318630] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/world/ahmed_world/dynamic_pose/info (gz.msgs.Pose_V) -> /ground_truth (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[create-2] [INFO] [1798009204.220900558] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798009207.213673619] [ros_gz_sim]: Entity creation successful.
+[INFO] [create-2]: process has finished cleanly [pid 5517]
+[localization-5] [INFO] [1798009207.676318808] [localization]: localization ready (EKF: wheel odometry + IMU gyro)
+[obstacle_detector-6] [INFO] [1798009207.899491662] [obstacle_detector]: obstacle_detector ready
+[mission_control-8] [INFO] [1798009207.927092069] [mission_control]: mission_control ready: task2, v_ref=1.00 m/s
+[evaluator-7] [INFO] [1798009208.048788884] [evaluator]: evaluator ready (ground truth, does not control the robot)
+[lane_detector-4] [INFO] [1798009209.544697582] [lane_detector]: lane_detector ready, waiting for /camera/image_raw
+[lane_detector-4] [INFO] [1798009209.760695284] [lane_detector]: psi=+0.000 rad  lines at [0.196, -0.196] m
+[parameter_bridge-3] [INFO] [1798009209.840941302] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[lane_detector-4] [INFO] [1798009211.317955628] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798009212.448299156] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798009213.606215364] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798009214.749149947] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798009215.313404713] [mission_control]: GO
+[mission_control-8] [INFO] [1798009215.460875655] [mission_control]: x=0.00 m  FOLLOW lane=right mode=CAMERA  y=+0.00 m  v=1.20  w=-0.00
+[lane_detector-4] [INFO] [1798009215.841967603] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798009216.598201062] [mission_control]: x=0.06 m  FOLLOW lane=right mode=CAMERA  y=+0.00 m  v=1.20  w=+0.00
+[lane_detector-4] [INFO] [1798009217.076459975] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798009217.656625221] [mission_control]: x=0.24 m  FOLLOW lane=right mode=CAMERA  y=+0.00 m  v=1.20  w=+0.00
+[lane_detector-4] [INFO] [1798009218.236991623] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798009218.665429413] [mission_control]: x=0.55 m  FOLLOW lane=right mode=CAMERA  y=-0.00 m  v=1.13  w=-0.00
+[lane_detector-4] [INFO] [1798009219.486902818] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.201] m
+[obstacle_detector-6] [INFO] [1798009219.552975212] [obstacle_detector]: obstacles (x, y, width): [(3.06, -0.0, 0.13)]
+[mission_control-8] [INFO] [1798009219.695169342] [mission_control]: x=0.93 m  FOLLOW lane=right mode=CAMERA  y=-0.00 m  v=1.06  w=-0.00
+[obstacle_detector-6] [INFO] [1798009220.573204750] [obstacle_detector]: obstacles (x, y, width): [(2.52, 0.01, 0.13)]
+[lane_detector-4] [INFO] [1798009220.582842839] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798009220.697389395] [mission_control]: x=1.46 m  FOLLOW lane=right mode=CAMERA  y=-0.00 m  v=1.07  w=+0.00
+[mission_control-8] [INFO] [1798009221.258977970] [mission_control]: t=5.5 s  x=1.95 m  OBSTACLE in right lane, 1.99 m ahead -> changing to the left lane
+[mission_control-8] [INFO] [1798009221.729380671] [mission_control]: x=2.27 m  CHANGE lane=left mode=CAMERA  y=+0.00 m  v=0.59  w=+0.20
+[lane_detector-4] [INFO] [1798009221.770362168] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.2] m
+[obstacle_detector-6] [INFO] [1798009221.778831584] [obstacle_detector]: obstacles (x, y, width): [(1.62, -0.09, 0.14)]
+[lane_detector-4] [INFO] [1798009222.961435058] [lane_detector]: psi=-0.079 rad  lines at [0.188, -0.215] m
+[mission_control-8] [INFO] [1798009222.972653251] [mission_control]: x=2.59 m  CHANGE lane=left mode=CAMERA  y=+0.02 m  v=0.70  w=+0.22
+[obstacle_detector-6] [INFO] [1798009222.977145365] [obstacle_detector]: obstacles (x, y, width): [(1.27, -0.26, 0.13)]
+[obstacle_detector-6] [INFO] [1798009224.065368458] [obstacle_detector]: obstacles (x, y, width): [(1.11, -0.31, 0.14)]
+[mission_control-8] [INFO] [1798009224.152600476] [mission_control]: x=2.76 m  CHANGE lane=left mode=CAMERA  y=+0.04 m  v=0.74  w=+0.20
+[lane_detector-4] [INFO] [1798009224.337426548] [lane_detector]: psi=-0.128 rad  lines at [0.177, -0.228] m
+[evaluator-7] [INFO] [1798009224.666302516] [evaluator]: TAPE CONTACT #1 at x=2.84 m (tape line y=+0.0)
+[mission_control-8] [INFO] [1798009225.255678261] [mission_control]: x=2.95 m  CHANGE lane=left mode=CAMERA  y=+0.07 m  v=0.86  w=+0.15
+[obstacle_detector-6] [INFO] [1798009225.382049027] [obstacle_detector]: obstacles (x, y, width): [(0.86, -0.36, 0.14)]
+[lane_detector-4] [INFO] [1798009225.689501865] [lane_detector]: psi=-0.203 rad  lines at [0.14] m
+[evaluator-7] [INFO] [1798009226.036280788] [evaluator]: TAPE CONTACT #2 at x=3.41 m (tape line y=+0.0)
+[mission_control-8] [INFO] [1798009226.512887083] [mission_control]: x=3.48 m  CHANGE lane=left mode=CAMERA  y=+0.18 m  v=0.81  w=-0.10
+[obstacle_detector-6] [INFO] [1798009227.346688404] [obstacle_detector]: obstacles (x, y, width): [(0.32, -0.34, 0.04)]
+[lane_detector-4] [INFO] [1798009227.423287533] [lane_detector]: psi=-0.299 rad  lines at [0.433, 0.012] m
+[mission_control-8] [INFO] [1798009227.531264618] [mission_control]: x=3.62 m  CHANGE lane=left mode=CAMERA  y=+0.21 m  v=0.82  w=-0.16
+[mission_control-8] [INFO] [1798009228.558717370] [mission_control]: x=4.11 m  CHANGE lane=left mode=CAMERA  y=+0.35 m  v=0.71  w=-0.23
+[lane_detector-4] [INFO] [1798009228.585209536] [lane_detector]: psi=-0.241 rad  lines at [0.231] m
+[mission_control-8] [INFO] [1798009229.460587173] [mission_control]: t=8.8 s  x=4.48 m  Lane change finished (x=4.48 m)
+[mission_control-8] [INFO] [1798009229.626134820] [mission_control]: x=4.55 m  FOLLOW lane=left mode=CAMERA  y=+0.42 m  v=0.80  w=-0.19
+[lane_detector-4] [INFO] [1798009229.699647705] [lane_detector]: psi=-0.097 rad  lines at [0.148, -0.255] m
+[obstacle_detector-6] [INFO] [1798009229.998105455] [obstacle_detector]: obstacles (x, y, width): [(3.09, 0.08, 0.13)]
+[mission_control-8] [INFO] [1798009230.660384636] [mission_control]: x=5.44 m  FOLLOW lane=left mode=CAMERA  y=+0.43 m  v=0.98  w=+0.03
+[lane_detector-4] [INFO] [1798009230.726039664] [lane_detector]: psi=+0.045 rad  lines at [0.171, -0.231] m
+[obstacle_detector-6] [INFO] [1798009231.128546261] [obstacle_detector]: obstacles (x, y, width): [(2.11, 0.06, 0.14)]
+[mission_control-8] [INFO] [1798009231.357448261] [mission_control]: t=10.5 s  x=6.03 m  OBSTACLE in left lane, 1.91 m ahead -> changing to the right lane
+[mission_control-8] [INFO] [1798009231.661064708] [mission_control]: x=6.29 m  CHANGE lane=right mode=CAMERA  y=+0.40 m  v=0.70  w=-0.19
+[lane_detector-4] [INFO] [1798009231.764860282] [lane_detector]: psi=+0.075 rad  lines at [0.206, -0.197] m
+[obstacle_detector-6] [INFO] [1798009232.364902010] [obstacle_detector]: obstacles (x, y, width): [(1.24, 0.23, 0.14)]
+[mission_control-8] [INFO] [1798009232.757334084] [mission_control]: x=6.78 m  CHANGE lane=right mode=CAMERA  y=+0.35 m  v=0.79  w=-0.14
+[lane_detector-4] [INFO] [1798009232.890147015] [lane_detector]: psi=+0.147 rad  lines at [-0.165] m
+[evaluator-7] [INFO] [1798009233.019980168] [evaluator]: TAPE CONTACT #3 at x=6.93 m (tape line y=+0.0)
+[obstacle_detector-6] [INFO] [1798009233.401576794] [obstacle_detector]: obstacles (x, y, width): [(0.73, 0.3, 0.14)]
+[mission_control-8] [INFO] [1798009233.804422934] [mission_control]: x=7.46 m  CHANGE lane=right mode=CAMERA  y=+0.20 m  v=0.86  w=+0.09
+[lane_detector-4] [INFO] [1798009233.925235232] [lane_detector]: psi=+0.231 rad  lines at [0.036, -0.377] m
+[evaluator-7] [INFO] [1798009233.998712920] [evaluator]: TAPE CONTACT #4 at x=7.65 m (tape line y=+0.0)
+[mission_control-8] [INFO] [1798009234.832384167] [mission_control]: x=8.25 m  CHANGE lane=right mode=CAMERA  y=+0.05 m  v=0.85  w=+0.13
+[lane_detector-4] [INFO] [1798009234.928064342] [lane_detector]: psi=+0.109 rad  lines at [0.169, -0.235] m
+[mission_control-8] [INFO] [1798009235.220869544] [mission_control]: t=13.5 s  x=8.54 m  Lane change finished (x=8.54 m)
+[mission_control-8] [INFO] [1798009235.853115336] [mission_control]: x=9.08 m  FOLLOW lane=right mode=CAMERA  y=-0.01 m  v=0.94  w=+0.06
+[lane_detector-4] [INFO] [1798009235.992223225] [lane_detector]: psi=+0.013 rad  lines at [0.218, -0.183] m
+[mission_control-8] [INFO] [1798009236.927106011] [mission_control]: x=9.85 m  FOLLOW lane=right mode=CAMERA  y=-0.02 m  v=0.98  w=+0.02
+[evaluator-7] [INFO] [1798009237.359836975] [evaluator]: RESULT  tape contacts: 4 [2.84, 3.41, 6.93, 7.65] | collisions: 0 | closest approach to an obstacle: 11.4 cm | pose samples: 1119, largest gap 2.5 cm
+[lane_detector-4] [INFO] [1798009237.351325202] [lane_detector]: psi=-0.010 rad  lines at [0.219, -0.182] m
+[mission_control-8] [INFO] [1798009237.440944141] [mission_control]: FINISHED 10.0 m in 12.1 s (simulation time). Path-tracking error: mean 2.9 cm, max 9.0 cm
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[parameter_bridge-3] [INFO] [1798009359.175994270] [rclcpp]: signal_handler(signum=2)
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 5519]
+[localization-5] Traceback (most recent call last):
+[localization-5]   File "/home/ahmeed/ahmed_ws/install/ahmed_sim/lib/ahmed_sim/localization", line 33, in <module>
+[localization-5]     sys.exit(load_entry_point('ahmed-sim', 'console_scripts', 'localization')())
+[localization-5]              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[localization-5]   File "/home/ahmeed/ahmed_ws/build/ahmed_sim/ahmed_sim/localization.py", line 70, in main
+[localization-5]     rclpy.spin(node)
+[localization-5]     ~~~~~~~~~~^^^^^^
+[localization-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/__init__.py", line 324, in spin
+[localization-5]     executor.spin_once()
+[localization-5]     ~~~~~~~~~~~~~~~~~~^^
+[localization-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 1033, in spin_once
+[localization-5]     self._spin_once_impl(timeout_sec)
+[localization-5]     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+[localization-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 1025, in _spin_once_impl
+[localization-5]     raise exception
+[localization-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/task.py", line 351, in _execute_coroutine_step
+[localization-5]     result = coro.send(None)
+[localization-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 675, in handler
+[localization-5]     call_coroutine = take_from_wait_list(entity)
+[localization-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 553, in _take_subscription
+[localization-5]     msg_info = sub.handle.take_message(sub.msg_type, sub.raw)
+[localization-5] RuntimeError: Unable to convert call argument '0' to Python object (#define PYBIND11_DETAILED_ERROR_MESSAGES or compile in debug mode for details)
+[INFO] [obstacle_detector-6]: process has finished cleanly [pid 5522]
+[INFO] [evaluator-7]: process has finished cleanly [pid 5523]
+[INFO] [mission_control-8]: process has finished cleanly [pid 5524]
+[INFO] [lane_detector-4]: process has finished cleanly [pid 5520]
+[ERROR] [localization-5]: process has died [pid 5521, exit code 1, cmd '/home/ahmeed/ahmed_ws/install/ahmed_sim/lib/ahmed_sim/localization --ros-args --params-file /tmp/launch_params_ev9_akom'].
+[ERROR] [gazebo-1]: process has died [pid 5516, exit code -2, cmd 'ruby /opt/ros/lyrical/opt/gz_tools_vendor/bin/gz sim -r /home/ahmeed/ahmed_ws/install/ahmed_sim/share/ahmed_sim/worlds/task2.sdf --render-engine ogre --force-version 10'].

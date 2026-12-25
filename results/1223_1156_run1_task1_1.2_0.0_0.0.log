@@ -1,0 +1,142 @@
+[INFO] [launch]: All log files can be found below /home/ahmeed/.ros/log/2026-12-23-11-56-56-366141-ahmeed-VMware-Virtual-Platform-14661
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [14669]
+[INFO] [create-2]: process started with pid [14670]
+[INFO] [parameter_bridge-3]: process started with pid [14671]
+[INFO] [lane_detector-4]: process started with pid [14672]
+[INFO] [localization-5]: process started with pid [14674]
+[INFO] [obstacle_detector-6]: process started with pid [14675]
+[INFO] [evaluator-7]: process started with pid [14676]
+[INFO] [mission_control-8]: process started with pid [14677]
+[create-2] [INFO] [1798019818.324090356] [ros_gz_sim]: Requesting list of world names.
+[parameter_bridge-3] [INFO] [1798019819.190111765] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798019819.202169479] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798019819.240458410] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798019819.264423380] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798019819.291109836] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/joint_states (gz.msgs.Model) -> /joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798019819.313206924] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/imu (gz.msgs.IMU) -> /imu (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798019819.320378723] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798019819.327620147] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/image_raw (gz.msgs.Image) -> /camera/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798019819.340412208] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/camera_info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798019819.351896297] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/world/ahmed_world/dynamic_pose/info (gz.msgs.Pose_V) -> /ground_truth (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[obstacle_detector-6] [INFO] [1798019820.951377627] [obstacle_detector]: obstacle_detector ready
+[localization-5] [INFO] [1798019821.284302599] [localization]: localization ready (EKF: wheel odometry + IMU gyro)
+[mission_control-8] [INFO] [1798019821.357509325] [mission_control]: mission_control ready: task1, v_ref=1.20 m/s
+[evaluator-7] [INFO] [1798019821.405903360] [evaluator]: evaluator ready (ground truth, does not control the robot)
+[lane_detector-4] [INFO] [1798019822.456366037] [lane_detector]: lane_detector ready, waiting for /camera/image_raw
+[create-2] [INFO] [1798019823.327839657] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798019828.330771328] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798019833.333951394] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798019838.335511037] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798019843.336563043] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798019848.337975497] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798019853.339286356] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798019858.341200250] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798019863.343661993] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798019868.344318104] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798019873.345339629] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798019878.346500132] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798019883.351031952] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798019888.352899115] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798019893.354041454] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798019898.356120109] [ros_gz_sim]: Requesting list of world names.
+[gazebo-1] Killed
+[create-2] [INFO] [1798019903.358036644] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798019908.360317524] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798019913.361238789] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798019918.362558453] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798019923.363652513] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798019928.365083250] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798019933.367424081] [ros_gz_sim]: Requesting list of world names.
+[ERROR] [gazebo-1]: process has died [pid 14669, exit code -9, cmd 'ruby /opt/ros/lyrical/opt/gz_tools_vendor/bin/gz sim -r /home/ahmeed/ahmed_ws/install/ahmed_sim/share/ahmed_sim/worlds/task1.sdf --render-engine ogre --force-version 10'].
+[ERROR] [parameter_bridge-3]: process has died [pid 14671, exit code -9, cmd '/opt/ros/lyrical/lib/ros_gz_bridge/parameter_bridge --ros-args --params-file /tmp/launch_params_ip8nyya1'].
+[ERROR] [create-2]: process has died [pid 14670, exit code -9, cmd '/opt/ros/lyrical/lib/ros_gz_sim/create -file /home/ahmeed/ahmed_ws/install/ahmed_sim/share/ahmed_sim/models/ahmed.sdf -name ahmed -x 0.0 -y 0.0 -z 0.005 -Y 0.0 --ros-args'].
+[lane_detector-4] [INFO] [1798019955.080184715] [lane_detector]: psi=-0.000 rad  lines at [0.196, -0.196] m
+[lane_detector-4] [INFO] [1798019956.138740570] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.201] m
+[lane_detector-4] [INFO] [1798019957.253407718] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798019958.203967023] [mission_control]: GO
+[mission_control-8] [INFO] [1798019958.287577881] [mission_control]: x=-0.00 m  FOLLOW lane=right mode=CAMERA  y=+0.00 m  v=1.44  w=-0.00
+[lane_detector-4] [INFO] [1798019958.352870386] [lane_detector]: psi=+0.000 rad  lines at [0.201, -0.201] m
+[mission_control-8] [INFO] [1798019958.462834734] [mission_control]: FINISHED 10.1 m in 0.1 s (simulation time). Path-tracking error: mean 0.0 cm, max 0.0 cm
+[lane_detector-4] [INFO] [1798019959.458466017] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.2] m
+[lane_detector-4] [INFO] [1798019960.663433943] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.2] m
+[lane_detector-4] [INFO] [1798019961.925743869] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.2] m
+[lane_detector-4] [INFO] [1798019962.982294905] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.2] m
+[lane_detector-4] [INFO] [1798019964.313241805] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.2] m
+[lane_detector-4] [INFO] [1798019965.473259245] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.2] m
+[lane_detector-4] [INFO] [1798019966.712772860] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.2] m
+[lane_detector-4] [INFO] [1798019967.884176973] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.2] m
+[lane_detector-4] [INFO] [1798019969.035777043] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.2] m
+[lane_detector-4] [INFO] [1798019970.075736137] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.2] m
+[lane_detector-4] [INFO] [1798019971.109649983] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.2] m
+[lane_detector-4] [INFO] [1798019972.274799212] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.2] m
+[lane_detector-4] [INFO] [1798019973.403347740] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.2] m
+[lane_detector-4] [INFO] [1798019974.448986534] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.2] m
+[lane_detector-4] [INFO] [1798019975.472888255] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.2] m
+[lane_detector-4] [INFO] [1798019976.480623352] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.2] m
+[lane_detector-4] [INFO] [1798019977.773150058] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.2] m
+[lane_detector-4] [INFO] [1798019979.027976978] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.2] m
+[lane_detector-4] [INFO] [1798019980.217941342] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.2] m
+[lane_detector-4] [INFO] [1798019981.369987155] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.2] m
+[lane_detector-4] [INFO] [1798019982.404573365] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.2] m
+[lane_detector-4] [INFO] [1798019983.420626286] [lane_detector]: psi=-0.000 rad  lines at [0.201, -0.2] m
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[localization-5] Exception ignored while calling deallocator <function Future.__del__ at 0x75a2b7f012d0>:
+[localization-5] Traceback (most recent call last):
+[localization-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/task.py", line 62, in __del__
+[localization-5]     def __del__(self) -> None:
+[localization-5] KeyboardInterrupt: 
+[mission_control-8] Traceback (most recent call last):
+[mission_control-8]   File "/home/ahmeed/ahmed_ws/install/ahmed_sim/lib/ahmed_sim/mission_control", line 33, in <module>
+[mission_control-8]     sys.exit(load_entry_point('ahmed-sim==0.1.0', 'console_scripts', 'mission_control')())
+[mission_control-8]              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[mission_control-8]   File "/home/ahmeed/ahmed_ws/install/ahmed_sim/lib/python3.14/site-packages/ahmed_sim/mission_control.py", line 110, in main
+[mission_control-8]     rclpy.spin(node)
+[mission_control-8]     ~~~~~~~~~~^^^^^^
+[mission_control-8]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/__init__.py", line 324, in spin
+[mission_control-8]     executor.spin_once()
+[mission_control-8]     ~~~~~~~~~~~~~~~~~~^^
+[mission_control-8]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 1033, in spin_once
+[mission_control-8]     self._spin_once_impl(timeout_sec)
+[mission_control-8]     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+[mission_control-8]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 1025, in _spin_once_impl
+[mission_control-8]     raise exception
+[mission_control-8]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/task.py", line 351, in _execute_coroutine_step
+[mission_control-8]     result = coro.send(None)
+[mission_control-8]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 675, in handler
+[mission_control-8]     call_coroutine = take_from_wait_list(entity)
+[mission_control-8]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 553, in _take_subscription
+[mission_control-8]     msg_info = sub.handle.take_message(sub.msg_type, sub.raw)
+[mission_control-8] RuntimeError: Unable to convert call argument '0' to Python object (#define PYBIND11_DETAILED_ERROR_MESSAGES or compile in debug mode for details)
+[localization-5] Traceback (most recent call last):
+[localization-5]   File "/home/ahmeed/ahmed_ws/install/ahmed_sim/lib/ahmed_sim/localization", line 33, in <module>
+[localization-5]     sys.exit(load_entry_point('ahmed-sim==0.1.0', 'console_scripts', 'localization')())
+[localization-5]              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[localization-5]   File "/home/ahmeed/ahmed_ws/install/ahmed_sim/lib/python3.14/site-packages/ahmed_sim/localization.py", line 70, in main
+[localization-5]     rclpy.spin(node)
+[localization-5]     ~~~~~~~~~~^^^^^^
+[localization-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/__init__.py", line 324, in spin
+[localization-5]     executor.spin_once()
+[localization-5]     ~~~~~~~~~~~~~~~~~~^^
+[localization-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 1033, in spin_once
+[localization-5]     self._spin_once_impl(timeout_sec)
+[localization-5]     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+[localization-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 1013, in _spin_once_impl
+[localization-5]     handler, entity, node = self.wait_for_ready_callbacks(
+[localization-5]                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[localization-5]         timeout_sec, None, wait_condition)
+[localization-5]         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[localization-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 983, in wait_for_ready_callbacks
+[localization-5]     return next(self._cb_iter)
+[localization-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 861, in _wait_for_ready_callbacks
+[localization-5]     wait_set = _rclpy.WaitSet(
+[localization-5]         entity_count.num_subscriptions,
+[localization-5]     ...<4 lines>...
+[localization-5]         entity_count.num_events,
+[localization-5]         self._context.handle)
+[localization-5] rclpy._rclpy_pybind11.RCLError: failed to initialize wait set: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/wait.c:110
+[INFO] [obstacle_detector-6]: process has finished cleanly [pid 14675]
+[INFO] [evaluator-7]: process has finished cleanly [pid 14676]
+[INFO] [lane_detector-4]: process has finished cleanly [pid 14672]
+[ERROR] [mission_control-8]: process has died [pid 14677, exit code 1, cmd '/home/ahmeed/ahmed_ws/install/ahmed_sim/lib/ahmed_sim/mission_control --ros-args --params-file /tmp/launch_params_5vzdbgep'].
+[ERROR] [localization-5]: process has died [pid 14674, exit code 1, cmd '/home/ahmeed/ahmed_ws/install/ahmed_sim/lib/ahmed_sim/localization --ros-args --params-file /tmp/launch_params_wiles7in'].

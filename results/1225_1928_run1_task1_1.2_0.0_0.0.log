@@ -1,0 +1,36 @@
+[INFO] [launch]: All log files can be found below /home/ahmeed/.ros/log/2026-12-25-19-34-50-761837-ahmeed-VMware-Virtual-Platform-15238
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [15246]
+[INFO] [create-2]: process started with pid [15247]
+[INFO] [parameter_bridge-3]: process started with pid [15248]
+[INFO] [lane_detector-4]: process started with pid [15249]
+[INFO] [localization-5]: process started with pid [15250]
+[INFO] [obstacle_detector-6]: process started with pid [15252]
+[INFO] [evaluator-7]: process started with pid [15253]
+[INFO] [mission_control-8]: process started with pid [15254]
+[create-2] [INFO] [1798220093.525216630] [ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1798220093.767525014] [ros_gz_sim]: Entity creation successful.
+[INFO] [create-2]: process has finished cleanly [pid 15247]
+[parameter_bridge-3] [INFO] [1798220094.904698793] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798220094.946205115] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798220095.036579299] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798220095.117263536] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798220095.179885103] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/joint_states (gz.msgs.Model) -> /joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798220095.218170843] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/imu (gz.msgs.IMU) -> /imu (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798220095.233921981] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798220095.260351555] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/image_raw (gz.msgs.Image) -> /camera/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798220095.297703948] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/camera_info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798220095.319667393] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/world/ahmed_world/dynamic_pose/info (gz.msgs.Pose_V) -> /ground_truth (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1798220095.327931458] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[gazebo-1] (2026-12-25 19:34:57.805) [error] [SimulationRunner.cc:274] Another world of the same name is running
+[localization-5] [INFO] [1798220101.144656108] [localization]: localization ready (EKF: wheel odometry + IMU gyro)
+[mission_control-8] [INFO] [1798220102.916778321] [mission_control]: mission_control ready: task1, v_ref=1.20 m/s
+[obstacle_detector-6] [INFO] [1798220103.130934658] [obstacle_detector]: obstacle_detector ready
+[evaluator-7] [INFO] [1798220106.116062539] [evaluator]: evaluator ready (ground truth, does not control the robot)
+[evaluator-7] [INFO] [1798220106.165444147] [evaluator]: RESULT  tape contacts: 0 [] | collisions: 0 | closest approach to an obstacle: n/a | pose samples: 1, largest gap 0.0 cm
+[lane_detector-4] [INFO] [1798220109.929809561] [lane_detector]: lane_detector ready, waiting for /camera/image_raw
+[parameter_bridge-3] terminate called after throwing an instance of 'rclcpp::exceptions::RCLError'
+[parameter_bridge-3]   what():  failed to publish message: cannot publish data, at ./src/rmw_publish.cpp:68, at ./src/rcl/publisher.c:285
+[ERROR] [parameter_bridge-3]: process has died [pid 15248, exit code -6, cmd '/opt/ros/lyrical/lib/ros_gz_bridge/parameter_bridge --ros-args --params-file /tmp/launch_params_25cg56n_'].
+[INFO] [gazebo-1]: process has finished cleanly [pid 15246]
+This event loop is already running
